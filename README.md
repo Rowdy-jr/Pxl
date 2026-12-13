@@ -8,31 +8,16 @@ A customizable Windows browsing experience that brings your workspace, AI assist
 
 ## Screenshots
 
-### A browsing space with its own identity
+The screenshot gallery is being prepared. Image files will be added here after the capture set has been curated and uploaded.
 
-| Crimson Peony | VOID REIGN |
-| --- | --- |
-| ![Crimson Peony New Tab](assets/screenshots/01-crimson-peony.png) | ![VOID REIGN New Tab](assets/screenshots/02-void-reign.png) |
+Planned gallery sections:
+- New Tab and wallpaper collection
+- Browser interface and toolbar
+- Settings and personalization
+- Gemini sidebar and browser tools
+- Downloads and PDF experience
 
-| Snow landscape | Light shard theme |
-| --- | --- |
-| ![Snow landscape New Tab](assets/screenshots/03-snow-landscape.png) | ![Light shard theme](assets/screenshots/04-light-shards.png) |
-
-### Settings and personalization
-
-![General settings](assets/screenshots/05-general-settings.png)
-
-![Appearance and wallpaper settings](assets/screenshots/06-appearance-wallpapers.png)
-
-### AI assistance and browser tools
-
-![Gemini sidebar](assets/screenshots/07-gemini-sidebar.png)
-
-![Browser context menu](assets/screenshots/08-context-menu.png)
-
-![Downloads interface](assets/screenshots/09-downloads.png)
-
-> Screenshot assets are being curated from the supplied capture set. More product screens will be added as they are verified.
+No image links are published yet, so visitors won't encounter broken image paths.
 
 ## What it brings together
 
