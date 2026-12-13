@@ -6,19 +6,33 @@ A customizable Windows browsing experience that brings your workspace, AI assist
 
 **Pxl Browser** is the public product showcase for **PxlMoon**, a Windows desktop browser focused on a personal, configurable browsing experience.
 
-## Preview
+## Screenshots
 
-Screenshots will be added by the project owner.
+### A browsing space with its own identity
 
-| New Tab | Settings |
+| Crimson Peony | VOID REIGN |
 | --- | --- |
-| _Screenshot coming soon_ | _Screenshot coming soon_ |
+| ![Crimson Peony New Tab](assets/screenshots/01-crimson-peony.png) | ![VOID REIGN New Tab](assets/screenshots/02-void-reign.png) |
 
-| Sidebar & AI assistance | Privacy & controls |
+| Snow landscape | Light shard theme |
 | --- | --- |
-| _Screenshot coming soon_ | _Screenshot coming soon_ |
+| ![Snow landscape New Tab](assets/screenshots/03-snow-landscape.png) | ![Light shard theme](assets/screenshots/04-light-shards.png) |
 
-Upload screenshots to [assets/screenshots](assets/screenshots/).
+### Settings and personalization
+
+![General settings](assets/screenshots/05-general-settings.png)
+
+![Appearance and wallpaper settings](assets/screenshots/06-appearance-wallpapers.png)
+
+### AI assistance and browser tools
+
+![Gemini sidebar](assets/screenshots/07-gemini-sidebar.png)
+
+![Browser context menu](assets/screenshots/08-context-menu.png)
+
+![Downloads interface](assets/screenshots/09-downloads.png)
+
+> Screenshot assets are being curated from the supplied capture set. More product screens will be added as they are verified.
 
 ## What it brings together
 
