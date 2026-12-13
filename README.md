@@ -66,6 +66,10 @@ Feature availability depends on the release. See the [Feature Overview](docs/FEA
 - **PxlMoon 1.9.3** — latest published release represented in this showcase.
 - **PxlMoon 1.9.4** — in development. New additions will be documented here after verification and release.
 
+## Get PxlMoon
+
+[Get it from Microsoft Store](https://apps.microsoft.com/detail/9P1GVB2LR6DS?hl=en-us&gl=IN) — official Store listing.
+
 ## Project links
 
 - [Application source](https://github.com/Rowdy-jr/Pxlmoon)
