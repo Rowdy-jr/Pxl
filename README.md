@@ -10,7 +10,7 @@ Pxl Browser is the public product showcase for **PxlMoon** — a Windows desktop
 
 ## Explore the interface
 
-The screenshots below are captured from the application. Select any image to view it at full size.
+The screenshots below are captured from previous versions of the application. Select any image to view it at full size; the current interface may differ.
 
 <table>
   <tr>
@@ -53,18 +53,20 @@ The screenshots below are captured from the application. Select any image to vie
 
 ## What makes Pxl different?
 
-- **Personalization** — themes, accent colours, wallpapers and configurable interface options.
+- **Personalization** — dark and classic light themes, custom accent colours, wallpapers and configurable toolbar and sidebar options.
 - **AI assistance** — an integrated Gemini sidebar with page-aware assistance and a native summarize action.
-- **Privacy controls** — browser privacy settings, per-site cookie controls and optional local diagnostic logging.
+- **Privacy controls** — native ad blocking with per-site controls, private browsing, permission controls and optional local diagnostics.
 - **Tab and session tools** — startup restore choices, Quick Tab Restore and drag-and-drop link handling.
-- **Everyday browsing** — dedicated downloads, media and system settings, plus practical browser utilities.
+- **Everyday browsing** — built-in PDF viewing, search suggestions, download controls, Media Hub and audio equalizer.
+- **Extensions** — optional, independently managed compatible WebView2 extensions; compatibility differs from Chrome.
 
 Feature availability depends on the release. See the [Feature Overview](docs/FEATURES.md) and [Release Notes](CHANGELOG.md).
 
 ## Release status
 
-- **PxlMoon 1.9.3** — latest published release represented in this showcase.
-- **PxlMoon 1.9.4** — in development. New additions will be documented here after verification and release.
+**PxlMoon 2.1.0 — submitted to Microsoft Store on December 31, 2026.** Store availability is pending; the installed version may differ until the update is published. Version 2.0 was not released separately.
+
+The 2.1 update focuses on reliable everyday browsing, a simpler automatic upgrade, keeping the ordinary browsing profile intact, improved local search suggestions, and privacy and download handling improvements. Extension support remains optional and starts off for new or migrated profiles. See the [full release highlights](CHANGELOG.md).
 
 ## Get PxlMoon
 
