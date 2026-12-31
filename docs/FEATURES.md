@@ -1,32 +1,36 @@
 # PxlMoon Feature Overview
 
-This page describes the product at a high level. Exact behaviour and availability may vary by version.
+This page describes the product at a high level, including changes submitted in version 2.1.0. Exact behavior and availability may vary by installed version, website and system. See the [release notes](../CHANGELOG.md) for submission status.
 
 ## Personalization
-- Theme and appearance controls.
-- Accent colour and wallpaper choices.
-- Configurable browser interface and sidebar options.
+- Dark and classic light themes, preset accent colours and a custom accent picker.
+- Wallpaper choices and configurable browser toolbar and sidebar.
+- Optional experimental theme-matched cursor.
+- Bundled offline interface language packs.
 
-## AI assistance
-- Integrated Gemini sidebar.
-- Page-aware assistance and a native summarize action.
-- Sidebar display and zoom controls.
+## AI assistance and workspace
+- Integrated Gemini sidebar with page-aware assistance and a native summarize action.
+- Sidebar display and zoom controls, Notes, and command palette.
 
 ## Privacy and security
-- Browser privacy settings.
-- Per-site cookie controls.
-- Optional diagnostic logging stored locally.
-- SHA-256 checksum comparison support.
+- Native ad blocker with per-site exceptions, private browsing and site permission controls.
+- Browser privacy settings and per-site cookie controls.
+- Optional local diagnostic logging and SHA-256 checksum comparison support.
+- Download safeguards and URL reputation options. Protection features reduce risk but do not guarantee that every unsafe site or unwanted ad is blocked.
 
 ## Tabs and browsing
-- Startup session restore choices.
-- Quick Tab Restore.
-- Drag-and-drop link handling.
-- Unsaved text warning when navigating away.
+- Startup session restore choices, Quick Tab Restore, drag-and-drop link handling.
+- Local address-bar and New Tab suggestions, built-in PDF viewing and Find on Page.
+- Unsaved text warnings where supported and unresponsive-tab recovery controls.
+- Configurable performance and memory settings.
 
 ## Downloads, media and system
-- Dedicated settings areas for downloads, media, tabs and system support.
-- Keyboard zoom shortcuts and mouse-wheel zoom support.
+- Dedicated downloads and media controls, Media Hub, and audio equalizer/effects.
+- Keyboard and mouse-wheel zoom support.
+- Download handling and recovery improvements.
 
-## Under verification
-The built-in PDF viewer and tab-unresponsive response prompt are being tested for the planned 1.9.4 release. They are not part of a published release until confirmed.
+## Extensions
+- Optional compatible WebView2 extensions, with explicit review and management controls.
+- Extension support starts off for new and migrated profiles; the ordinary website profile is retained.
+- Native ad blocking and extension-based blocking are separate controls.
+- Chrome browser UI extensions, extension APIs and individual websites may have compatibility limitations. Universal Chrome Web Store installation or ad-free YouTube playback is not promised.
